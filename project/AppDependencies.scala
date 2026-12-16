@@ -3,8 +3,8 @@ import sbt.*
 object AppDependencies {
 
   private val playVersion = "play-30"
-  private val hmrcBootstrapVersion = "10.7.0"
-  private val hmrcMongoVersion = "2.14.0"
+  private val hmrcBootstrapVersion = "10.10.0"
+  private val hmrcMongoVersion = "2.15.0"
 
   val compile: Seq[ModuleID] = Seq(
     "uk.gov.hmrc.mongo"      %% s"hmrc-mongo-$playVersion"        % hmrcMongoVersion,
